@@ -1,4 +1,4 @@
-Welcome to the Air wiki, a collection of information about Air web framework.
+Welcome to the Air wiki, a collection of information about this framework.
 
 ## Contributing
 
