@@ -1,0 +1,11 @@
+## Code Format
+
+1. 100 characters per line.
+2. Use `<Tab>` to indentation.
+3. A `<Tab>` occupies 8 spaces.
+4. Use `//` to comment.
+5. Use `gofmt` to format all go files.
+
+## Testing
+
+1. Use `go test` to test whether the Air can server properly.
