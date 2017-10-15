@@ -1,6 +1,6 @@
 ## Code Format
 
-1. 100 characters per line.
+1. 80 characters per line.
 2. Use `<Tab>` to indentation.
 3. A `<Tab>` occupies 8 spaces.
 4. Use `//` to comment.
