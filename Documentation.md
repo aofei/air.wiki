@@ -19,12 +19,10 @@ import "github.com/sheng/air"
 
 func main() {
 	a := air.New()
-	a.GET("/", homeHandler)
+	a.GET("/", func(req *air.Request, res *air.Response) error {
+		return res.String("Hello, 世界")
+	})
 	a.Serve()
-}
-
-func homeHandler(c *air.Context) error {
-	return c.String("Hello, 世界")
 }
 ```
 
