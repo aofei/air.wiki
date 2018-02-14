@@ -8,4 +8,4 @@
 
 ## Testing
 
-1. Use `go test` to test whether Air can server properly.
+1. Use `go test` to test whether Air can serve properly.
