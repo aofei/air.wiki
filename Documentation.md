@@ -33,7 +33,7 @@ $ go run hello.go
 
 ### 4. Browse results
 
-Visit `http://localhost:2333`.
+Visit `http://localhost:8080`.
 
 ### 5. Learn more
 
