@@ -6,6 +6,7 @@
 * [go-yaml/yaml](https://github.com/go-yaml/yaml): It makes this framework able to read YAML-based configuration documents.
 * [gorilla/websocket](https://github.com/gorilla/websocket): It makes this framework able to support WebSocket.
 * [labstack/echo](https://github.com/labstack/echo): It is the prototype of this framework.
+* [mitchellh/mapstructure](github.com/mitchellh/mapstructure): It makes this framework able to parse configuration documents.
 * [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for this framework can serve properly.
 * [tdewolff/minify](https://github.com/tdewolff/minify): It makes this framework able to minify asset files as much as possible.
 * [vmihailenco/msgpack](https://github.com/vmihailenco/msgpack): It makes this framework able to support MessagePack.
