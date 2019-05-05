@@ -1,4 +1,4 @@
-Welcome to the Air wiki, a collection of information about this framework.
+Welcome to the Air wiki, a collection of information about Air.
 
 This wiki is open to editing by any member of the Air community with a GitHub account.
 
