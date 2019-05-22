@@ -1,6 +1,5 @@
 * [BurntSushi/toml](https://github.com/BurntSushi/toml): It makes Air able to read TOML-based configuration documents.
 * [VictoriaMetrics/fastcache](https://github.com/VictoriaMetrics/fastcache): It makes Air able to cache asset files with in-memory efficiently.
-* [armon/go-proxyproto](https://github.com/armon/go-proxyproto): It makes Air able to handle the PROXY protocol.
 * [cespare/xxhash](https://github.com/cespare/xxhash): It makes Air able to get file digest efficiently.
 * [fsnotify/fsnotify](https://github.com/fsnotify/fsnotify): It makes Air able to hot update things.
 * [go-yaml/yaml](https://github.com/go-yaml/yaml): It makes Air able to read YAML-based configuration documents.
